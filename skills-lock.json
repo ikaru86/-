@@ -21,6 +21,13 @@
       "source": "vercel-labs/skills",
       "sourceType": "github"
     },
+    "free-llm-apis": {
+      "commit": "1fcc26d38cf7d2f2cd45baed6144759b57c5f6a5",
+      "computedHash": "aadb704359453f467d906521ce7e5a1d6ab87aa970937a4af80cb47b34666b64",
+      "skillPath": "free-llm-apis/SKILL.md",
+      "source": "mnfst/awesome-free-llm-apis",
+      "sourceType": "github"
+    },
     "mcp-builder": {
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "computedHash": "5a699fa929d99d7e6b1ebe10f13bf960d9ad452b70bd0733efd5d1de9524e285",
