@@ -28,6 +28,13 @@
       "source": "mnfst/awesome-free-llm-apis",
       "sourceType": "github"
     },
+    "hindsight-docs": {
+      "commit": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+      "computedHash": "096b2fe8162c5c8507c2f65e36eadd720f15cfaa38f639c03ae1e8b4017bcc6e",
+      "skillPath": "skills/hindsight-docs/SKILL.md",
+      "source": "hindsightai/hindsight",
+      "sourceType": "github"
+    },
     "mcp-builder": {
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "computedHash": "5a699fa929d99d7e6b1ebe10f13bf960d9ad452b70bd0733efd5d1de9524e285",
